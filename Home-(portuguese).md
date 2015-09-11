@@ -7,4 +7,4 @@ que possa ser útil para futuros leitores. Com isso poderemos minimizar diversas
 surgem quando estamos iniciando com a nova interface.
 
 
-[Registrando modelos na administração](https://github.com/sshwsfc/django-xadmin/wiki/Registrando-novos-modelo-no-adminstra%C3%A7%C3%A3o)
+[Registrando modelos na administração](https://github.com/sshwsfc/django-xadmin/wiki/Registrando-novos-modelo-no-site-xadmin)
