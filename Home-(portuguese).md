@@ -6,5 +6,5 @@ A ideia poder criar documentação que abranja diversos aspectos de xadmin, de f
 que possa ser útil para futuros leitores. Com isso poderemos minimizar diversas dúvidas que
 surgem quando estamos iniciando com a nova interface.
 
-
-[Registrando modelos na administração](https://github.com/sshwsfc/django-xadmin/wiki/Registrando-novos-modelo-no-site-xadmin)
+* **[Configurando xadmin em um novo/existente projeto](https://github.com/sshwsfc/django-xadmin/wiki/Como-configurar-xadmin-em-um-projeto-existente)**
+* **[Registrando modelos na administração](https://github.com/sshwsfc/django-xadmin/wiki/Registrando-novos-modelo-no-site-xadmin)**
