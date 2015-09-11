@@ -32,7 +32,7 @@ urlpatterns = patterns("",
 )
 ```
 
-Note que também é necessário chamar a função `xadmin.autodiscover`. É essa a função que vai carregar scripts **adminx.py**, definidos dentro de aplicativos do seu projeto que por suas vez, vão registrar modelos no site.
+Note que também é necessário chamar a função `xadmin.autodiscover`. É essa a função que vai carregar scripts **adminx.py**, definidos dentro de aplicativos do seu projeto que por sua vez, vão registrar modelos no site.
 
 Para finalizar teste seu site (ainda com as configurações padrão), no endereço padrão do django
 
