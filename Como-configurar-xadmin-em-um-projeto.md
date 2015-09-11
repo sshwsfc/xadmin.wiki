@@ -24,10 +24,16 @@ Após realizar o prodimento acima, basta registrar a **[url do site](https://doc
 do seu projeto.
 
 ```
+import xadmin
+xadmin.autodiscover()
+
 urlpatterns = patterns("",
     url(r'^xadmin/', include(xadmin.site.urls))
 )
 ```
 
-E rodar o site (ainda com as configurações padrão), no endereço
+Note que também é necessário chamar a função `xadmin.autodiscover`. É essa a função que vai carregar scripts **adminx.py**, definidos dentro de aplicativos do seu projeto que por suas vez, vão registrar modelos no site.
+
+Para finalizar teste seu site (ainda com as configurações padrão), no endereço padrão do django
+
 `http://127.0.0.1:8000/xadmin/`
